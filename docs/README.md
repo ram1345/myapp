@@ -610,8 +610,8 @@ pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-hos
 
 ### Contact Information
 For technical support or questions, please contact:
-- Email: support@university.edu
-- Phone: (555) 123-4568
+- Email: ramanjiavuduri.123@gmail.com
+- Phone: +44 7887176719
 
 ---
 
